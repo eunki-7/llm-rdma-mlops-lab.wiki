@@ -23,4 +23,4 @@ featuring **performance, scalability, and observability** best practices.
 ---
 
 ## 📊 Architecture
-![Architecture Diagram](../images/1.png)
+<img width="1536" height="1024" alt="1" src="https://github.com/user-attachments/assets/2d56b756-0c8e-41db-9281-d30b092fd039" />
